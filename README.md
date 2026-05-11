@@ -6,7 +6,7 @@ I bridge the gap between business needs and technical implementation. With a bac
 ---
 
 ### 🚀 What I'm working on
-- 🛠 Transitioning into **System Analysis (Middle level)** through intensive training.
+- 🛠 Transitioning into **System Analysis** through intensive training.
 - 📐 Deep diving into **API Design (REST, gRPC)** and **Microservices Architecture**.
 - 📊 Mastering **SQL** and **System Integration** patterns.
 
