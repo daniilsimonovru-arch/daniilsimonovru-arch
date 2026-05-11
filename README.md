@@ -1,7 +1,7 @@
 # Hi, I'm Daniil! 👋
 
 ### Business Analyst | Aspiring System Analyst
-I have a solid background in **Business Analysis (Yandex Practicum)** and hands-on experience managing complex **E-commerce B2B operations** at Ozon. 
+I have a solid background in **Business Analysis** and hands-on experience managing complex **E-commerce B2B operations** at Ozon. 
 
 Currently, I am expanding my expertise into **System Analysis** to bridge the gap between business strategy and technical architecture.
 
